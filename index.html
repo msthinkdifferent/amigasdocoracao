@@ -2131,6 +2131,14 @@
 
   slides.forEach(function (s) {
     s.querySelectorAll('img').forEach(function (im) { im.setAttribute('loading', 'lazy'); im.setAttribute('decoding', 'async'); });
+    // como no editor do Claude: fundos absolutos que vêm antes do conteúdo ficam atrás dele
+    var sec = s.firstElementChild; if (!sec) return;
+    var kids = sec.children;
+    for (var i = 0; i < kids.length; i++) {
+      var st = (kids[i].getAttribute('style') || '').replace(/\s/g, '');
+      if (st.indexOf('position:absolute') < 0) break;
+      if (st.indexOf('z-index') < 0) kids[i].style.zIndex = '-1';
+    }
   });
 
   function escala() {
