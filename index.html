@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grupo Amigas do Coração · Nossa Jornada</title>
+<meta name="description" content="A jornada do Grupo Amigas do Coração: ações, conquistas e muito amor pelo Abrigo Espírita Manuel Viana de Carvalho.">
+<meta property="og:title" content="Grupo Amigas do Coração · Nossa Jornada">
+<meta property="og:description" content="Conheça a nossa história de 2021 até hoje.">
+<meta property="og:image" content="logo.jpg">
+<link rel="icon" href="logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --coral:#E2574C; --coral-esc:#B4413B; --verde:#1F7A6E; --verde-esc:#134F47; --creme:#FFFDF9; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { height:100%; }
+  body {
+    font-family:'Inter', Arial, sans-serif; color:#fff; overflow:hidden;
+    background:var(--verde-esc);
+  }
+  .fundo {
+    position:fixed; inset:0; background:url('fundo.jpg') center/cover no-repeat;
+    transform:scale(1.08); animation:zoom 18s ease-out forwards; filter:saturate(0.9);
+  }
+  .veu {
+    position:fixed; inset:0;
+    background:radial-gradient(ellipse at center, rgba(19,79,71,0.82) 0%, rgba(19,79,71,0.93) 60%, rgba(12,52,46,0.98) 100%);
+  }
+  main {
+    position:relative; z-index:2; min-height:100%; display:flex; flex-direction:column;
+    align-items:center; justify-content:center; text-align:center; padding:32px 24px 72px; gap:22px;
+  }
+  .logo {
+    width:132px; height:132px; border-radius:50%; object-fit:cover;
+    border:5px solid rgba(255,255,255,0.9); box-shadow:0 18px 40px rgba(0,0,0,0.35);
+    opacity:0; animation:sobe .9s .1s ease-out forwards;
+  }
+  .rotulo {
+    font-weight:600; letter-spacing:5px; font-size:14px; color:#F6C1BA; text-transform:uppercase;
+    opacity:0; animation:sobe .9s .35s ease-out forwards;
+  }
+  h1 {
+    font-family:'Plus Jakarta Sans', Arial, sans-serif; font-weight:800; line-height:1.02;
+    font-size:clamp(44px, 8vw, 104px); letter-spacing:-2px; max-width:1000px;
+    opacity:0; animation:sobe .9s .55s ease-out forwards;
+  }
+  .traco { width:110px; height:7px; border-radius:4px; background:var(--coral); opacity:0; animation:sobe .9s .75s ease-out forwards; }
+  p.sub {
+    font-size:clamp(17px, 2vw, 22px); line-height:1.5; max-width:640px; color:rgba(255,255,255,0.88);
+    opacity:0; animation:sobe .9s .9s ease-out forwards;
+  }
+  .botao {
+    margin-top:14px; display:inline-flex; align-items:center; gap:14px;
+    font-family:'Plus Jakarta Sans', Arial, sans-serif; font-weight:800; font-size:clamp(18px, 2.2vw, 24px);
+    letter-spacing:2px; color:#fff; text-decoration:none; text-transform:uppercase;
+    background:var(--coral); padding:22px 44px; border-radius:999px;
+    box-shadow:0 14px 34px rgba(226,87,76,0.45);
+    opacity:0; animation:sobe .9s 1.15s ease-out forwards, pulsa 2.4s 2.2s ease-in-out infinite;
+    transition:background .2s, transform .2s;
+  }
+  .botao:hover, .botao:focus-visible { background:var(--coral-esc); transform:translateY(-2px) scale(1.03); outline:none; }
+  .botao svg { width:26px; height:26px; flex:none; }
+  .dica { font-size:14px; color:rgba(255,255,255,0.6); opacity:0; animation:sobe .9s 1.4s ease-out forwards; }
+  footer {
+    position:fixed; bottom:18px; left:0; right:0; z-index:2; text-align:center;
+    font-size:13px; color:rgba(255,255,255,0.55); letter-spacing:1px;
+  }
+  .coracao { position:fixed; z-index:1; opacity:0.07; pointer-events:none; }
+  @keyframes sobe { from { opacity:0; transform:translateY(22px); } to { opacity:1; transform:none; } }
+  @keyframes zoom { to { transform:scale(1); } }
+  @keyframes pulsa {
+    0%,100% { box-shadow:0 14px 34px rgba(226,87,76,0.45), 0 0 0 0 rgba(226,87,76,0.55); }
+    50% { box-shadow:0 14px 34px rgba(226,87,76,0.45), 0 0 0 18px rgba(226,87,76,0); }
+  }
+  @media (prefers-reduced-motion: reduce) { * { animation:none !important; opacity:1 !important; } }
+</style>
+</head>
+<body>
+  <div class="fundo" aria-hidden="true"></div>
+  <div class="veu" aria-hidden="true"></div>
+  <svg class="coracao" style="left:-90px;bottom:-60px;width:460px" viewBox="0 0 40 36" aria-hidden="true"><path d="M20 35 C20 35 0 22 0 10 C0 4 5 0 10 0 C14 0 18 3 20 6 C22 3 26 0 30 0 C35 0 40 4 40 10 C40 22 20 35 20 35Z" fill="#fff"/></svg>
+  <svg class="coracao" style="right:-60px;top:-50px;width:320px" viewBox="0 0 40 36" aria-hidden="true"><path d="M20 35 C20 35 0 22 0 10 C0 4 5 0 10 0 C14 0 18 3 20 6 C22 3 26 0 30 0 C35 0 40 4 40 10 C40 22 20 35 20 35Z" fill="#fff"/></svg>
+
+  <main>
+    <img class="logo" src="logo.jpg" alt="Logo do Grupo Amigas do Coração">
+    <p class="rotulo">Grupo Amigas do Coração</p>
+    <h1>Nossa jornada</h1>
+    <div class="traco"></div>
+    <p class="sub">De 2021 até hoje: ações, conquistas e muito amor pelo Abrigo Espírita Manuel Viana de Carvalho.</p>
+    <a class="botao" id="iniciar" href="https://claude.ai/artifact/Rb8ku9tpzwnHEWGRyGoJ8F">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="rgba(255,255,255,0.22)"/><path d="M10 7.5v9l7-4.5z" fill="#fff"/></svg>
+      Iniciar apresentação
+    </a>
+    <p class="dica">Dica: use tela cheia para assistir na TV ou no telão.</p>
+  </main>
+
+  <footer>São Gabriel · RS</footer>
+
+  <script>
+    // Deixa o botão já selecionado: basta apertar Enter (ou OK no controle da TV).
+    window.addEventListener('load', function () {
+      setTimeout(function () { try { document.getElementById('iniciar').focus({ preventScroll: true }); } catch (e) {} }, 1300);
+    });
+  </script>
+</body>
+</html>
