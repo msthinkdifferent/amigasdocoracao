@@ -48,18 +48,18 @@
   #zonaEsq { left:0; } #zonaDir { right:0; }
 
   /* tela inicial */
-  #inicio {
+  #abertura {
     position:fixed; inset:0; z-index:30; display:flex; flex-direction:column; align-items:center; justify-content:center;
     gap:20px; text-align:center; padding:24px; color:#fff;
     background:radial-gradient(ellipse at center, rgba(19,79,71,0.80) 0%, rgba(13,52,46,0.93) 65%, rgba(8,33,29,0.97) 100%);
     transition:opacity .5s ease;
   }
-  #inicio.saindo { opacity:0; pointer-events:none; }
-  #inicio img { width:120px; height:120px; border-radius:50%; object-fit:cover; border:5px solid rgba(255,255,255,.92); box-shadow:0 18px 40px rgba(0,0,0,.35); }
-  #inicio .rotulo { font:600 14px/1 Inter, Arial, sans-serif; letter-spacing:5px; color:#F6C1BA; text-transform:uppercase; }
-  #inicio h1 { font:800 clamp(40px,7vw,92px)/1.02 'Plus Jakarta Sans', Arial, sans-serif; letter-spacing:-2px; color:#fff; }
-  #inicio .traco { width:110px; height:7px; border-radius:4px; background:#E2574C; }
-  #inicio p.sub { font:400 clamp(16px,1.9vw,21px)/1.5 Inter, Arial, sans-serif; color:rgba(255,255,255,.88); max-width:620px; }
+  #abertura.saindo { opacity:0; pointer-events:none; }
+  #abertura img { width:120px; height:120px; border-radius:50%; object-fit:cover; border:5px solid rgba(255,255,255,.92); box-shadow:0 18px 40px rgba(0,0,0,.35); }
+  #abertura .rotulo { font:600 14px/1 Inter, Arial, sans-serif; letter-spacing:5px; color:#F6C1BA; text-transform:uppercase; }
+  #abertura h1 { font:800 clamp(40px,7vw,92px)/1.02 'Plus Jakarta Sans', Arial, sans-serif; letter-spacing:-2px; color:#fff; }
+  #abertura .traco { width:110px; height:7px; border-radius:4px; background:#E2574C; }
+  #abertura p.sub { font:400 clamp(16px,1.9vw,21px)/1.5 Inter, Arial, sans-serif; color:rgba(255,255,255,.88); max-width:620px; }
   #iniciar {
     all:unset; cursor:pointer; margin-top:10px; display:inline-flex; align-items:center; gap:14px;
     font:800 clamp(18px,2.1vw,23px)/1 'Plus Jakarta Sans', Arial, sans-serif; letter-spacing:2px; text-transform:uppercase; color:#fff;
@@ -68,7 +68,7 @@
   }
   #iniciar:hover, #iniciar:focus-visible { background:#B4413B; transform:scale(1.03); }
   #iniciar svg { width:26px; height:26px; }
-  #inicio .dica { font:400 14px/1.4 Inter, Arial, sans-serif; color:rgba(255,255,255,.65); }
+  #abertura .dica { font:400 14px/1.4 Inter, Arial, sans-serif; color:rgba(255,255,255,.65); }
   @keyframes pulsa { 0%,100% { box-shadow:0 14px 34px rgba(226,87,76,.45), 0 0 0 0 rgba(226,87,76,.5); } 50% { box-shadow:0 14px 34px rgba(226,87,76,.45), 0 0 0 18px rgba(226,87,76,0); } }
 </style>
 </head>
@@ -2112,7 +2112,7 @@
   <button id="cheia" aria-label="Tela cheia">⛶ Tela cheia</button>
 </nav>
 
-<div id="inicio">
+<div id="abertura">
   <img src="logo.jpg" alt="Logo do Grupo Amigas do Coração">
   <p class="rotulo">Grupo Amigas do Coração</p>
   <h1>Nossa jornada</h1>
@@ -2198,7 +2198,7 @@
     if (iniciado) return;
     iniciado = true;
     telaCheia();
-    var ini = document.getElementById('inicio'); ini.classList.add('saindo'); setTimeout(function () { ini.style.display = 'none'; }, 550);
+    var ini = document.getElementById('abertura'); ini.classList.add('saindo'); setTimeout(function () { ini.style.display = 'none'; }, 550);
     ir(atual);
     acordar();
   }
